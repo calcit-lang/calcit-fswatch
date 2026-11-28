@@ -29,6 +29,7 @@
           :schema $ quote $ Fn FswatchOptions
             Fn FswatchEvent $ -> Unit
             -> FfiTask
+            :open :decode
       :ns $ %{} 'NsEntry (:doc |)
         :code $ quote $ ns fswatch.core
           :require
