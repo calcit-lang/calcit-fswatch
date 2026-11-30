@@ -87,7 +87,7 @@ fswatch.core/FswatchEvent :type :modify :path |folder/demo.cirru :extra |Data-co
 
 https://github.com/calcit-lang/dylib-workflow
 
-本仓库使用正式 Calcit 0.52.0，默认入口显式声明 native target，空 reload
+本仓库使用正式 Calcit 0.53.0，默认入口显式声明 native target，空 reload
 返回 `&unit`。原生任务句柄通过 `ffi:task` 包装为真正的 FfiTask；原生事件在
 适配边界经 `decode-map-as` 恢复并校验 FswatchEvent 的类型与字段。
 公开合同、watcher 的事件顺序、取消和 backpressure 行为，以及 Rust 依赖与
