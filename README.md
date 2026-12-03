@@ -4,7 +4,7 @@
 
 ### 使用者影响
 
-候选模块 **0.0.27** 使用正式 Calcit **0.57.0**；已发布 **0.0.26** 配对 Calcit **0.53.0**，**0.0.25** 配对 Calcit **0.52.0**。请同步工具链，并用 `build.sh` 按锁定依赖重建本机动态库。 原生事件回调仍会检查并解码外部结构体；0.49 起将其标记为开放解码边界并产生 `W_RUNTIME_TYPE_PREDICATE`，启用 `--deny-migration-warnings` 时会阻断。
+候选模块 **0.0.28** 使用正式 Calcit **0.58.0**；已发布 **0.0.27** 配对 Calcit **0.57.0**，**0.0.26** 配对 Calcit **0.53.0**，**0.0.25** 配对 Calcit **0.52.0**。请同步工具链，并用 `build.sh` 按锁定依赖重建本机动态库。 原生事件回调仍会检查并解码外部结构体；0.49 起将其标记为开放解码边界并产生 `W_RUNTIME_TYPE_PREDICATE`，启用 `--deny-migration-warnings` 时会阻断。
 
 `FswatchOptions`、`FswatchEvent` 和 `FfiTask` 继续使用原合同。保留任务句柄以便主动取消，遇到队列溢出后重新扫描再启动。事件的开放 `Tag` 仍由原生 watcher 提供。
 
