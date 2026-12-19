@@ -17,7 +17,7 @@ APIs:
 ```cirru
 fswatch.core/fswatch! (fswatch.core/FswatchOptions :path |folder/ :duration 200)
   fn (event)
-    hint-fn $ Fn fswatch.core/FswatchEvent $ -> Unit
+    fn-type $ Fn fswatch.core/FswatchEvent $ -> Unit
     println (:type event) (:path event)
     , &unit
 ```
