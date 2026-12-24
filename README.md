@@ -2,6 +2,8 @@
 
 > internally it calls [Rust notify](https://github.com/notify-rs/notify) to watch the folder.
 
+[Browse `calcit.cirru` online in Calcit Viewer](https://repo.calcit-lang.org/calcit-viewer/?repo=calcit-lang/calcit-fswatch)
+
 ### 使用者影响
 
 正式版 **0.0.37** 配对 Calcit **0.66.0**，已发布 **0.0.36** 配对预发布 Calcit **0.66.0-rc.1**，已发布 **0.0.35** 配对预发布 Calcit **0.65.0-rc.1**，正式版 **0.0.34** 配对 Calcit **0.64.0**，正式版 **0.0.33** 配对 Calcit **0.63.0**，正式版 **0.0.32** 配对 Calcit **0.62.0**；**0.0.31** 配对预发布 Calcit **0.62.0-alpha.4**，已发布 **0.0.30** 配对 Calcit **0.58.2**，已发布 **0.0.29** 配对 Calcit **0.58.1**，已发布 **0.0.28** 配对 Calcit **0.58.0**，**0.0.27** 配对 Calcit **0.57.0**，**0.0.26** 配对 Calcit **0.53.0**，**0.0.25** 配对 Calcit **0.52.0**。请同步工具链，并用 `build.sh` 按锁定依赖重建本机动态库。原生事件回调在 `(:open :decode)` 边界使用 `try-struct->map` 与 `decode-map-as` 校验并解码外部结构体，不再依赖已于 0.62.0 移除的 `struct?`。
