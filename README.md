@@ -2,7 +2,7 @@
 
 > internally it calls [Rust notify](https://github.com/notify-rs/notify) to watch the folder.
 
-<a href="https://repo.calcit-lang.org/calcit-viewer/?repo=calcit-lang/calcit-fswatch" target="_blank" rel="noopener noreferrer">Browse <code>calcit.cirru</code> online in Calcit Viewer</a>
+Browse `calcit.cirru` online in <a href="https://viewer.calcit-lang.org/?repo=calcit-lang/calcit-fswatch" target="_blank" rel="noopener noreferrer">Calcit Viewer</a>
 
 ### 使用者影响
 
@@ -19,7 +19,6 @@ APIs:
 ```cirru
 fswatch.core/fswatch! (fswatch.core/FswatchOptions :path |folder/ :duration 200)
   fn (event)
-    fn-type $ Fn fswatch.core/FswatchEvent $ -> Unit
     println (:type event) (:path event)
     , &unit
 ```
